@@ -3,35 +3,37 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Laos-Thai Trend Analytics</title>
+    <title>Laos-Thai Deep Trend Analytics</title>
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <style>
         body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; background: #0f172a; color: #f8fafc; margin: 0; padding: 16px; }
-        .container { max-width: 900px; margin: 0 auto; }
+        .container { max-width: 960px; margin: 0 auto; }
         .header { text-align: center; padding: 16px 0; }
         .header h2 { margin: 0 0 8px 0; color: #38bdf8; }
         .header p { margin: 0; color: #94a3b8; font-size: 14px; }
+        .pill { display: inline-block; background: #0284c7; color: #fff; padding: 2px 10px; border-radius: 99px; font-size: 12px; margin-top: 6px; }
         .grid { display: grid; grid-template-columns: 1fr; gap: 16px; margin-top: 16px; }
         @media (min-width: 768px) { .grid { grid-template-columns: 1.4fr 1fr; } }
         .card { background: #1e293b; border-radius: 12px; padding: 16px; box-shadow: 0 4px 6px rgba(0,0,0,0.2); }
         .card h3 { margin: 0 0 12px 0; font-size: 16px; color: #e2e8f0; }
-        table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 14px; }
-        th, td { padding: 10px; text-align: left; border-bottom: 1px solid #334155; }
-        th { color: #38bdf8; }
-        .badge { background: #334155; color: #f8fafc; padding: 4px 8px; border-radius: 6px; font-size: 12px; white-space: nowrap; }
-        .table-wrap { overflow-x: auto; max-height: 450px; }
+        table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 13px; }
+        th, td { padding: 10px 8px; text-align: left; border-bottom: 1px solid #334155; }
+        th { color: #38bdf8; position: sticky; top: 0; background: #1e293b; }
+        .badge { background: #334155; color: #f8fafc; padding: 4px 8px; border-radius: 6px; font-size: 11px; white-space: nowrap; }
+        .table-wrap { overflow-x: auto; max-height: 500px; }
     </style>
 </head>
 <body>
     <div class="container">
         <div class="header">
-            <h2>📊 วิเคราะห์ความสนใจคนลาว-ไทย (Real Data)</h2>
-            <p>อัปเดตล่าสุด: 2026-11-28 08:24 | ข้อมูลไม่ซ้ำทั้งหมด 202 รายการ</p>
+            <h2>📊 วิเคราะห์ความสนใจคนลาว-ไทย (Deep Mining)</h2>
+            <p>อัปเดตล่าสุด: 2026-11-28 08:45 | ฐานข้อมูลสะสมทั้งหมด 473 รายการ</p>
+            <span class="pill">+ เพิ่มข้อมูลใหม่รอบนี้ 271 รายการ</span>
         </div>
 
         <div class="grid">
             <div class="card">
-                <h3>จำนวนหัวข้อที่ค้นพบแยกตามหมวดหมู่</h3>
+                <h3>จำนวนหัวข้อสะสมแยกตามหมวดหมู่</h3>
                 <canvas id="barChart"></canvas>
             </div>
             <div class="card">
@@ -41,1224 +43,3323 @@
         </div>
 
         <div class="card" style="margin-top: 16px;">
-            <h3>รายการคำค้นหาและกระแสทั้งหมด (202 รายการ)</h3>
+            <h3>รายการคำค้นหาเชิงลึก (แสดง 500 รายการล่าสุด)</h3>
             <div class="table-wrap">
                 <table>
                     <thead>
-                        <tr><th>#</th><th>หมวดหมู่</th><th>หัวข้อที่คนค้นหา / ดูจริง</th><th>สถานะ / ยอดวิว</th></tr>
+                        <tr><th>#</th><th>หมวดหมู่</th><th>หัวข้อที่คนค้นหา / ดูจริง</th><th>วันที่พบ</th><th>สถานะ / ยอดวิว</th></tr>
                     </thead>
                     <tbody>
         <tr>
             <td>1</td>
-            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>ອັດຕາແລກປ່ຽນ ມື້ນີ້ 2026</td>
-            <td>High Search Intent</td>
+            <td><span class="badge">หางาน / หารายได้</span></td>
+            <td>น้ำใจไทยส่งไปลาว</td>
+            <td>2026-11-28</td>
+            <td>ຍອດເບິ່ງ 59.130 ເທື່ອ</td>
         </tr>
         <tr>
             <td>2</td>
-            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>ອັດຕາແລກປ່ຽນ ມື້ນີ້ bcel</td>
-            <td>High Search Intent</td>
+            <td><span class="badge">หางาน / หารายได้</span></td>
+            <td>เริ่มต้นอย่างไรเมื่ออยากส่งออกสินค้า | เศรษฐกิจติดบ้าน</td>
+            <td>2026-11-28</td>
+            <td>ຍອດເບິ່ງ 70.125 ເທື່ອ</td>
         </tr>
         <tr>
             <td>3</td>
-            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>ອັດຕາແລກປ່ຽນ 2026</td>
-            <td>High Search Intent</td>
+            <td><span class="badge">หางาน / หารายได้</span></td>
+            <td>อยากส่งสินค้าไปขายที่ลาว ต้องทำอย่างไร ?</td>
+            <td>2026-11-28</td>
+            <td>ຍອດເບິ່ງ 73.264 ເທື່ອ</td>
         </tr>
         <tr>
             <td>4</td>
-            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>ອັດຕາແລກປ່ຽນ 2025</td>
-            <td>High Search Intent</td>
+            <td><span class="badge">หางาน / หารายได้</span></td>
+            <td>ผู้ส่งสินค้าไทย เล็งเปลี่ยนเส้นทางขนของผ่าน สปป.ลาว เข้ากัมพูชา | ข่าวค่ำ | 15 ก.ค. 68</td>
+            <td>2026-11-28</td>
+            <td>ຍອດເບິ່ງ 157.702 ເທື່ອ</td>
         </tr>
         <tr>
             <td>5</td>
-            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>ອັດຕາແລກປ່ຽນ ມື້ນີ້ 2024</td>
-            <td>High Search Intent</td>
+            <td><span class="badge">หางาน / หารายได้</span></td>
+            <td>ส่งของไปต่างประเทศยังไง ราคา เท่าไหร่ | How to sent EMS world</td>
+            <td>2026-11-28</td>
+            <td>ຍອດເບິ່ງ 169.712 ເທື່ອ</td>
         </tr>
         <tr>
             <td>6</td>
-            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>ອັດຕາແລກປ່ຽນ ldb</td>
-            <td>High Search Intent</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>คนลาวสั่งของจากไทย lazada ວິທີສັ່ງເຄື່ອງຈາກໄທມາລາວດ້ວຍຕົວເອງ</td>
+            <td>2026-11-28</td>
+            <td>ຍອດເບິ່ງ 171.877 ເທື່ອ</td>
         </tr>
         <tr>
             <td>7</td>
-            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>ອັດຕາແລກປ່ຽນເງິນຕາຕ່າງປະເທດ 2026</td>
-            <td>High Search Intent</td>
+            <td><span class="badge">หางาน / หารายได้</span></td>
+            <td>ซูเปอร์วิงส์ ซีซั่น1 | EP.25 อาบน้ำเจ้าบุญยิ่ง | Super Wings Thailand</td>
+            <td>2026-11-28</td>
+            <td>ຍອດເບິ່ງ 305.614 ເທື່ອ</td>
         </tr>
         <tr>
             <td>8</td>
-            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>ອັດຕາແລກປ່ຽນເງິນຕາຕ່າງປະເທດ 2025</td>
-            <td>High Search Intent</td>
+            <td><span class="badge">หางาน / หารายได้</span></td>
+            <td>ขายของไปลาวให้รวยด้วยเทคนิค10ข้อ(ที่ไม่มีใครบอกคุณ)[SabaideeStudio]EP.18</td>
+            <td>2026-11-28</td>
+            <td>ຍອດເບິ່ງ 584.146 ເທື່ອ</td>
         </tr>
         <tr>
             <td>9</td>
             <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>ອັດຕາແລກປ່ຽນ 2026 ວັນນີ້</td>
-            <td>High Search Intent</td>
+            <td>วิธีโอนเงินผ่านโทรศัพท์ กสิกร | k plus | กสิกรไทย</td>
+            <td>2026-11-28</td>
+            <td>ຍອດເບິ່ງ 195.794 ເທື່ອ</td>
         </tr>
         <tr>
             <td>10</td>
             <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>ອັດຕາແລກປ່ຽນ bcel one</td>
-            <td>High Search Intent</td>
+            <td>จับหนุ่มไทยลอบขนเงินกว่า5ล้านข้ามฝั่งลาว | 02-12-63 | ไทยรัฐนิวส์โชว์</td>
+            <td>2026-11-28</td>
+            <td>ຍອດເບິ່ງ 196.124 ເທື່ອ</td>
         </tr>
         <tr>
             <td>11</td>
             <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>ອັດຕາແລກປ່ຽນ ມື້ນີ້ 2023</td>
-            <td>High Search Intent</td>
+            <td>คืบหน้า "คดีแอร์มีนา" พบเป็น "คนลาว" โอนเงินจากหลวงพระบาง | 11 ก.ค. 69 | คุยข่าวเย็นช่อง8</td>
+            <td>2026-11-28</td>
+            <td>ຍອດເບິ່ງ 204.962 ເທື່ອ</td>
         </tr>
         <tr>
             <td>12</td>
-            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>ອັດຕາແລກປ່ຽນມື້ນີ້ 2026</td>
-            <td>High Search Intent</td>
+            <td><span class="badge">หางาน / หารายได้</span></td>
+            <td>วิธีทำน้ำยาป่าปลา​แบบลาว -  ເຂົ້າປຸ້ນນໍ້າປົ່ນປາ -  Kao poon Lao - Khao Poon Nam Paa</td>
+            <td>2026-11-28</td>
+            <td>ຍອດເບິ່ງ 12.157 ເທື່ອ</td>
         </tr>
         <tr>
             <td>13</td>
-            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>ອັດຕາແລກປ່ຽນເງິນຕາຕ່າງປະເທດ 2024</td>
-            <td>High Search Intent</td>
+            <td><span class="badge">หางาน / หารายได้</span></td>
+            <td>วิธีแก้ อาการจานดาวเทียม lao sat</td>
+            <td>2026-11-28</td>
+            <td>ຍອດເບິ່ງ 22.912 ເທື່ອ</td>
         </tr>
         <tr>
             <td>14</td>
             <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>ອັດຕາແລກປ່ຽນ st bank</td>
-            <td>High Search Intent</td>
+            <td>ວິທີສະໝັກ PayPal ລາວ ແລະ ຜູກບັນຊິທະນາຄານ BCELone ປີ 2025, วิธีสมัคร paypal</td>
+            <td>2026-11-28</td>
+            <td>ຍອດເບິ່ງ 34.059 ເທື່ອ</td>
         </tr>
         <tr>
             <td>15</td>
-            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>ອັດຕາແລກປ່ຽນມື້ນີ້ 2025</td>
-            <td>High Search Intent</td>
+            <td><span class="badge">หางาน / หารายได้</span></td>
+            <td>เสบสด ต้อนรับ 2026 ลำวงลาวม่วนๆ</td>
+            <td>2026-11-28</td>
+            <td>ຍອດເບິ່ງ 893.129 ເທື່ອ</td>
         </tr>
         <tr>
             <td>16</td>
-            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>ໂອນເງິນ unitel</td>
-            <td>High Search Intent</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ຮີດງາມຂອງສາວລາວ | ເພງລາວມ່ວນໆ ຍອດຮິດ 2026</td>
+            <td>2026-11-28</td>
+            <td>ຍອດເບິ່ງ 945.858 ເທື່ອ</td>
         </tr>
         <tr>
             <td>17</td>
-            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>ໂອນເງິນ bcel</td>
-            <td>High Search Intent</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>แพงอ้าย 2026 ( ແພງອ້າຍ ) SOPHANA x Nutdao x Mild&Mint x BiGYAI [ LIVE SESSION ]</td>
+            <td>2026-11-28</td>
+            <td>ຍອດເບິ່ງ 4.227.443 ເທື່ອ</td>
         </tr>
         <tr>
             <td>18</td>
-            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>ໂອນເງິນ m phone</td>
+            <td><span class="badge">หางาน / หารายได้</span></td>
+            <td>ไป ลาว ยัง ไง pantip</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>19</td>
-            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>ໂອນເງິນ bcel one</td>
+            <td><span class="badge">หางาน / หารายได้</span></td>
+            <td>แผนที่ ประเทศ ลาว 2026</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>20</td>
-            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>ໂອນເງິນ ldb</td>
+            <td><span class="badge">หางาน / หารายได้</span></td>
+            <td>แผนที่ ลาว จีน</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>21</td>
-            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>ໂອນເງິນຜ່ານ bcel one</td>
+            <td><span class="badge">หางาน / หารายได้</span></td>
+            <td>แผนที่ ลาว ใต้ ปาก เซ</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>22</td>
-            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>ໂອນເງິນ etl</td>
+            <td><span class="badge">หางาน / หารายได้</span></td>
+            <td>แผนที่ ลาว ติด ไทย</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>23</td>
-            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>ເຕີມເງິນ free fire</td>
+            <td><span class="badge">หางาน / หารายได้</span></td>
+            <td>แผนที่ ลาว เวียดนาม</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>24</td>
-            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>ເຕີມເງິນ unitel</td>
+            <td><span class="badge">หางาน / หารายได้</span></td>
+            <td>แผนที่ ลาว แบบ ละเอียด</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>25</td>
-            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>ເຕີມເງິນ m money</td>
+            <td><span class="badge">หางาน / หารายได้</span></td>
+            <td>แผนที่ ลาว เหนือ</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>26</td>
-            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>ເຕີມເງິນ u money</td>
+            <td><span class="badge">หางาน / หารายได้</span></td>
+            <td>แผนที่ ลาว ใต้</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>27</td>
-            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>ເຕີມເງິນ mobile legends</td>
+            <td><span class="badge">หางาน / หารายได้</span></td>
+            <td>แผนที่ ลาว ไทย</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>28</td>
-            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>เรทเงินกีบ บาท</td>
+            <td><span class="badge">หางาน / หารายได้</span></td>
+            <td>แผนที่ ลาว</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>29</td>
-            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>เรทเงินกีบวันนี้</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>กลุ่ม หวย ลาว แม่น ๆ</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>30</td>
-            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>เรทเงินกีบแลกบาท</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>กลุ่ม หวย ลาว ฮานอย เด็ด ๆ facebook</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>31</td>
-            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>เรทเงินกีบดอลลาร์</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>กลุ่ม หวย ลาว</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>32</td>
-            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>เรทเงินกีบ ไทย</td>
+            <td><span class="badge">หางาน / หารายได้</span></td>
+            <td>กลุ่ม คน ลาว หา งาน ใน ไทย</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>33</td>
-            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>เรทเงินกีบเป็นบาท</td>
+            <td><span class="badge">หางาน / หารายได้</span></td>
+            <td>ลาว กลุ่ม ชาติพันธุ์</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>34</td>
-            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>เรทเงินกีบลาว</td>
+            <td><span class="badge">หางาน / หารายได้</span></td>
+            <td>กลุ่มลาวครั่ง</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>35</td>
-            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>เรทเงินกีบลาววันนี้</td>
+            <td><span class="badge">หางาน / หารายได้</span></td>
+            <td>กลุ่มลาวโซ่ง</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>36</td>
-            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>เรทเงินกีบตอนนี้</td>
+            <td><span class="badge">หางาน / หารายได้</span></td>
+            <td>กลุ่มลาวเวียง</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>37</td>
-            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>โอนเงินไปลาว กรุงไทย</td>
+            <td><span class="badge">หางาน / หารายได้</span></td>
+            <td>กลุ่ม ลาว telegram</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>38</td>
-            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>โอนเงินไปลาวผ่าน แอ พ กสิกร</td>
+            <td><span class="badge">หางาน / หารายได้</span></td>
+            <td>ลาวกลุ่ม</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>39</td>
-            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>โอนเงินไปลาว ไทย พาณิชย์</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>เที่ยว ลาว tiktok</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>40</td>
-            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>โอนเงินไปลาวยังไง</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>เติม เหรียญ tiktok ลาว</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>41</td>
-            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>โอนเงินไปลาว ทํา ยัง ไง</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>tiktok เพลง ลาว</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>42</td>
-            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>โอนเงินไปลาว กสิกร</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>tiktok shop ลาว</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>43</td>
-            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>โอนเงินไปลาว กรุงเทพ</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>tiktok คนลาว</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>44</td>
-            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>โอนเงินไปลาว ค่าธรรมเนียม</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดาว tiktok ลาว</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>45</td>
-            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
-            <td>ຂົນສົ່ງ anousith</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>tiktok หวย ลาว</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>46</td>
-            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
-            <td>ຂົນສົ່ງ unitel</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดูบอล ฟรี ลีก อังกฤษ</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>47</td>
-            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
-            <td>ຂົນສົ່ງ dhl</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดูบอล ฟรี สด</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>48</td>
-            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
-            <td>ຂົນສົ່ງ captain</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดูบอล ฟรี ทีมชาติไทย</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>49</td>
-            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
-            <td>ຂົນສົ່ງ j&t</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดูบอล ฟรี คู่ไหนบ้าง</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>50</td>
-            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
-            <td>ຂົນສົ່ງ in english</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดูบอล ฟรี แมนยู</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>51</td>
-            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
-            <td>ຂົນສົ່ງ idea</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดูบอล ฟรี บอล โลก</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>52</td>
-            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
-            <td>newton ຂົນສົ່ງ</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดูบอล ฟรี ไทย ลาว</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>53</td>
-            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
-            <td>เช็คพัสดุไปรษณีย์</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดูบอล ฟรี livescorethai</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>54</td>
-            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
-            <td>เช็คพัสดุแฟลช</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดูบอล ฟรี livescore</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>55</td>
-            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
-            <td>เช็คพัสดุ j&t</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดูบอล ฟรี mono</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>56</td>
-            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
-            <td>เช็คพัสดุไปรษณีย์ไทย</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดู ราคา บอล โลก</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>57</td>
-            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
-            <td>เช็คพัสดุ kex</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดู ราคา บอล ไหล ล่าสุด</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>58</td>
-            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
-            <td>เช็คพัสดุ spx</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดู ราคา บอล วัน นี้ ครับ</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>59</td>
-            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
-            <td>เช็คพัสดุเคอรี่</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดู ราคา บอล สด</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>60</td>
-            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
-            <td>เช็คพัสดุ ems</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดู บอล ราคา หน่อย ครับ</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>61</td>
-            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
-            <td>เช็คพัสดุshopee</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดูบอล ราคาถูก</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>62</td>
-            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
-            <td>เช็คพัสดุ flash</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดู บอล สด แอ ป ไหน</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>63</td>
-            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
-            <td>สั่งของจากไทยมาลาว</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดู บอล ผ่าน แอ ป</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>64</td>
-            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
-            <td>สั่งของจากไทยมาญี่ปุ่น</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดู บอล โลก แอ ป ไหน</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>65</td>
-            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
-            <td>สั่งของจากไทยมาออส</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดู บอล แอ ป ไหน ดี สุด</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>66</td>
-            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
-            <td>สั่งของจากไทยมาจีน</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดู บอล แอ ป ais</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>67</td>
-            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
-            <td>สั่งของจากไทยมาอเมริกา</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดู บอล แอ ป ไหน ดี</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>68</td>
-            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
-            <td>สั่งของจากไทยมาเยอรมัน</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดู บอล แอ ป ไหน ได้ บ้าง</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>69</td>
-            <td><span class="badge">หางาน / หารายได้</span></td>
-            <td>ຊອກວຽກ lao jobs</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดู บอล แอ ป monomax</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>70</td>
-            <td><span class="badge">หางาน / หารายได้</span></td>
-            <td>ຊອກວຽກ 2025</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดู บอล แอ ป ท รู</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>71</td>
-            <td><span class="badge">หางาน / หารายได้</span></td>
-            <td>ຊອກວຽກ part time</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดู บอล แอ ป ไหน</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>72</td>
-            <td><span class="badge">หางาน / หารายได้</span></td>
-            <td>ຊອກວຽກ 2026</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ปกติ ดู บอล ที่ไหน</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>73</td>
-            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>ຫາເງິນອອນລາຍ 2025</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดู บอล ไทย ที่ไหน</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>74</td>
-            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>ຫາເງິນອອນລາຍ 2026</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดู บอล โลก ที่ไหนได้ บ้าง</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>75</td>
-            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>ຫາເງິນອອນລາຍ 2024</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดู บอล สด ที่ไหน</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>76</td>
-            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>app ຫາເງິນ</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดู บอล โลก ที่ไหน</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>77</td>
-            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>ຫາເງິນຈາກ youtube</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดู บอล ที่ไหน คุ้ม สุด</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>78</td>
-            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
-            <td>ວິທີຕັ້ງເນັດ ຫລັກ 5 2025</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดูบอลกันที่ไหน</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>79</td>
-            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
-            <td>ວິທີຕັ້ງ google</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดู บอล ที่ไหน ดี</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>80</td>
-            <td><span class="badge">หางาน / หารายได้</span></td>
-            <td>ວິທີລົງທະບຽນ lao telecom</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดู บอล ที่ไหนได้ บ้าง</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>81</td>
-            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
-            <td>ວິທີຕັ້ງເນັດ ຫລັກ 5 2024</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดู บอล โลก ยัง ไง ได้ บ้าง</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>82</td>
-            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
-            <td>ວິທີຕັ້ງເນັດຫລັກ 7 2024</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดู บอล monomax ยัง ไง</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>83</td>
-            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
-            <td>ວິທີຕັ້ງເນັດຫລັກ 7 2025</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดู บอล ไทย ยัง ไง</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>84</td>
-            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>ວິທີເຕີມເກມ mobile</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดู บอล ฟรี ยัง ไง</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>85</td>
-            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>ວິທີເຕີມເກມ mobile legends</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดู บอล สด ยัง ไง</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>86</td>
-            <td><span class="badge">หางาน / หารายได้</span></td>
-            <td>ວິທີລົງທະບຽນ unitel</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดู ราคา บอล ยัง ไง</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>87</td>
-            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
-            <td>ວິທີຕັ້ງ play store</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดู บอล โลก ยัง ไง</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>88</td>
-            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
-            <td>ວິທີຕັ້ງເນັດ ຫລັກ 5 2026</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดู บอล ยัง ไง ให้ สนุก</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>89</td>
-            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
-            <td>ວິທີຕັ້ງເນັດ ຫລັກ 9 2025</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดู บอล ยัง ไง ให้ เป็น</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>90</td>
-            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>ວິທີເຕີມເກມ free fire</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดู บอล ยัง ไง</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>91</td>
-            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
-            <td>ວິທີຕັ້ງເນັດ ຫລັກ 9 2026</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดู บอล โลก 2026 ฟรี สด</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>92</td>
-            <td><span class="badge">หางาน / หารายได้</span></td>
-            <td>ວິທີຂຽນ cv</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดู บอล โลก 2026 ฟรี ช่อง ไหน</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>93</td>
-            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
-            <td>ວິທີປ່ຽນ pdf ເປັນ word</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดู บอล โลก 2026 ได้ ที่ไหน</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>94</td>
-            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
-            <td>วิธีสมัครเน็ตหลัก 5</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดู บอล โลก 2026 สด</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>95</td>
-            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
-            <td>วิธีสมัคร gmail ใหม่</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดู บอล โลก 2026 สด ออนไลน์</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>96</td>
-            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
-            <td>วิธีสมัคร email ใหม่</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดู บอล โลก 2026</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>97</td>
-            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
-            <td>วิธีสมัคร 1688 มือ ถือ</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดู บอล โลก 2026 ฟรี</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>98</td>
-            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
-            <td>วิธีสมัครเน็ตราคา</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดู บอล 2026 สด</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>99</td>
-            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
-            <td>วิธีสมัคร vk ด้วย email</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดู บอล 2026 ฟรี</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>100</td>
-            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
-            <td>วิธีสมัครเน็ต</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>หวย ฮานอย ลาว แบ่งปัน ฟรี</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>101</td>
-            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
-            <td>วิธีสมัครเน็ตหลัก 9</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>โปรแกรม คํานวณ หวย ลาว ฟรี</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>102</td>
-            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
-            <td>วิธีสมัคร gmail</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>หวยลาวสาธารณะแบ่งปันฟรี</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>103</td>
-            <td><span class="badge">หาคู่ / ความสัมพันธ์</span></td>
-            <td>app ຫາຄູ່</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ตาราง หวย ลาว ฟรี</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>104</td>
-            <td><span class="badge">หาคู่ / ความสัมพันธ์</span></td>
-            <td>หา คู่ ลาว</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>แผง หวย ลาว ฟรี</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>105</td>
-            <td><span class="badge">หาคู่ / ความสัมพันธ์</span></td>
-            <td>app หา คู่ ลาว</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ป้าย หวย ลาว ฟรี</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>106</td>
-            <td><span class="badge">หาคู่ / ความสัมพันธ์</span></td>
-            <td>หา คู่ คน ลาว</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>หวย ลาว แบ่งปัน ฟรี</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>107</td>
-            <td><span class="badge">หาคู่ / ความสัมพันธ์</span></td>
-            <td>หา คู่ ลาว โสด pantip 2022</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>โปรแกรม หวย ลาว ฟรี</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>108</td>
-            <td><span class="badge">หาคู่ / ความสัมพันธ์</span></td>
-            <td>แอ พ หา คู่ ลาว pantip</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ตรวจ หวย ลาว ราคา</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>109</td>
-            <td><span class="badge">หาคู่ / ความสัมพันธ์</span></td>
-            <td>หาแฟน ลาว บา ดู</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>หวย ลาว เรท ราคา</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>110</td>
-            <td><span class="badge">หาคู่ / ความสัมพันธ์</span></td>
-            <td>หา แฟน ลาว</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>หวย ลาว ชุด ราคา จ่าย</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>111</td>
-            <td><span class="badge">หาคู่ / ความสัมพันธ์</span></td>
-            <td>หา แฟน ลาว ใน ไทย</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>หวย ชุด ลาว ราคา</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>112</td>
-            <td><span class="badge">หาคู่ / ความสัมพันธ์</span></td>
-            <td>หา แฟน คน ลาว</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>หวย ลาว ล่าสุด ราคา</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>113</td>
-            <td><span class="badge">หาคู่ / ความสัมพันธ์</span></td>
-            <td>หาแฟนคนลาวยังไง</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>หวย ลาว ราคา ทอง วัน นี้</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>114</td>
-            <td><span class="badge">หาคู่ / ความสัมพันธ์</span></td>
-            <td>อยาก หา แฟน ลาว</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>หวย ลาว ราคา กี่ บาท</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>115</td>
-            <td><span class="badge">หาคู่ / ความสัมพันธ์</span></td>
-            <td>แอ ป หา แฟน ลาว</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>หวยลาวราคาทอง</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>116</td>
-            <td><span class="badge">หาคู่ / ความสัมพันธ์</span></td>
-            <td>ไปหาแฟนที่ลาว</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>หวยลาวราคาเท่าไหร่</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>117</td>
-            <td><span class="badge">หาคู่ / ความสัมพันธ์</span></td>
-            <td>สาวลาวเล่นแอพหาคู่อะไร</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>แอ ป หวย ลาว ที่ นิยม</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>118</td>
-            <td><span class="badge">หาคู่ / ความสัมพันธ์</span></td>
-            <td>แอ ป หา คู่ ลาว</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>แอ ป หวย ลาว วัน นี้</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>119</td>
-            <td><span class="badge">หาคู่ / ความสัมพันธ์</span></td>
-            <td>คน ลาว เล่น แอ ป หา คู่ อะไร</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ซื้อหวยลาวในแอปเป๋าตัง</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>120</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>ຫວຍລາວວັນນີ້ 2026</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>หวย ลาว ใน แอ ป</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>121</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>ຫວຍລາວ ວັນນີ້ 2025</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ซื้อ หวย ลาว แอ ป ไหน</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>122</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>ຫວຍລາວ 2025</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>หวย ลาว ออก วัน ที่ไหน</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>123</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>ຫວຍລາວ 2024</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>หวย ลาว พัฒนา ออก ที่ไหน</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>124</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>ຫວຍລາວ app</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>หวย ลาว เวียงจันทน์ ซื้อ ที่ไหน</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>125</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>ຫວຍລາວ ตรวจ หวย</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>หวย ลาว ซื้อ ที่ไหน pantip</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>126</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>ຫວຍລາວ ตรวจหวยลาว</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ซื้อ หวย ลาว ที่ไหน กัน</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>127</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>ຫວຍລາວ ตรวจหวยลาว ล่าสุด วันนี้</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ซื้อ หวย ลาว ที่ไหน ปลอดภัย</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>128</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>ຫວຍລາວ ตรวจหวยลาววันนี้29</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>หวย ลาว ดู ที่ไหน</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>129</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>ຫວຍລາວ ตรวจหวยลาว ล่าสุด</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>หวย ลาว ออก ที่ไหน</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>130</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>ຫວຍລາວ ตรวจ หวย ลาว ล่าสุด วัน นี้ ไทยรัฐ</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>หวย ลาว ดู ยัง ไง ว่า ถูก</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>131</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>ຫວຍລາວ ตรวจหวยลาววันนี้</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>หวย ลาว ซื้อ ยัง ไง ให้ ถูก</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>132</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>ຫວຍລາວ ตรวจหวยลาววันนี้30</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ซื้อ หวย ลาว ยัง ไง pantip</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>133</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>ຫວຍລາວ ตรวจหวยลาว6ตัว</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>หวย ลาว ดู ยัง ไง</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>134</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>ຫວຍລາວ ตรวจหวยลาววันนี้10</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>หวย ลาว เล่น ยัง ไง ออก วัน ไหน</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>135</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>ຂ່າວລາວ 2025</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>หวย ลาว ออก ยัง ไง</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>136</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>ຂ່າວລາວ 2026</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>หวย ลาว จ่าย ยัง ไง</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>137</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>ຂ່າວລາວ 2024</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>เล่น หวย ลาว ยัง ไง pantip</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>138</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>ຂ່າວ ປກສ 2025</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>หวย ลาว เล่น ยัง ไง</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>139</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>ຂ່າວຕ່າງປະເທດ 2026</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>หวย ลาว ยัง ไง</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>140</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>ຂ່າວກິລາ lao national tv</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>หวย ลาว 8 7 2026</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>141</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>ຂ່າວ 2026</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>หวย ลาว 8 6 2026</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>142</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>ຂ່າວສານ 2026</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>หวย ลาว 1 6 2026</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>143</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>ຂ່າວສານ 2025</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>หวย ลาว 4 3 2026</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>144</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>ຂ່າວສານ 2024</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>หวย ลาว 8 4 2026</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>145</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>หวยลาววันนี้</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>หวย ลาว 4 2 2026</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>146</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>หวยลาววันนี้ออกอะไร</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>หวย ลาว 2 2 2026</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>147</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>หวยลาวย้อนหลัง</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ผลหวยลาว2026</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>148</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>หวยลาวออกอะไร</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>สถิติ หวย ลาว 2026</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>149</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>หวยลาวพัฒนาวันนี้</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>หวย ลาว 2026</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>150</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>หวยลาวล่าสุด</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ຂ່າວ ປກສ 2026</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>151</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>หวยลาวออกกี่โมง</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ຫວຍລາວ 2 3 2026</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>152</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>หวยลาวออกวันนี้ สด</td>
+            <td><span class="badge">หาคู่ / ความสัมพันธ์</span></td>
+            <td>สาวลาว แอปจีน</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>153</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>หวยลาวออกวันนี้</td>
+            <td><span class="badge">หาคู่ / ความสัมพันธ์</span></td>
+            <td>จีบสาวลาวได้ที่ไหน</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>154</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>หวยลาว 6 ตัว ย้อน หลัง ทุกงวด 69</td>
+            <td><span class="badge">หาคู่ / ความสัมพันธ์</span></td>
+            <td>หาสาว ลาวได้ที่ไหน</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>155</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>หวยลาวออก</td>
+            <td><span class="badge">หาคู่ / ความสัมพันธ์</span></td>
+            <td>สาวลาว เป็นคนยังไง</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>156</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>หวยลาว 6 ตัว ย้อน หลัง ทุกงวด 2568</td>
+            <td><span class="badge">หาคู่ / ความสัมพันธ์</span></td>
+            <td>สาวลาวนิสัยยังไง</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>157</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>ดูบอลสด</td>
+            <td><span class="badge">หาคู่ / ความสัมพันธ์</span></td>
+            <td>สาวลาวไลฟ์สด</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>158</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>ดูบอลออนไลน์</td>
+            <td><span class="badge">หาคู่ / ความสัมพันธ์</span></td>
+            <td>สาวลาวใกล้ฉัน</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>159</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>ดูบอลสด วันนี้</td>
+            <td><span class="badge">หาคู่ / ความสัมพันธ์</span></td>
+            <td>สาวลาวน่ารัก</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>160</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>ดูบอลสด 999</td>
+            <td><span class="badge">หาคู่ / ความสัมพันธ์</span></td>
+            <td>สาวลาวกับจีน</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>161</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>ดูบอลดูหนัง</td>
+            <td><span class="badge">หาคู่ / ความสัมพันธ์</span></td>
+            <td>สาวลาว จีน</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>162</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>ดูบอลสด 199</td>
+            <td><span class="badge">หาคู่ / ความสัมพันธ์</span></td>
+            <td>สาวลาวเวียงจันทน์</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>163</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>ดูบอลสด 365</td>
+            <td><span class="badge">หาคู่ / ความสัมพันธ์</span></td>
+            <td>สาวลาวบ่าวไทย</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>164</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>ดูบอลสดฟรี</td>
+            <td><span class="badge">หาคู่ / ความสัมพันธ์</span></td>
+            <td>สาวลาวสวยๆ</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>165</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>ดูบอลออนไลน์สด</td>
+            <td><span class="badge">หาคู่ / ความสัมพันธ์</span></td>
+            <td>สาวลาวใต้</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>166</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>ดูบอลสด facebook</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>วิธี สมัคร netflix ฟรี 1 เดือน 2569</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>167</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>ดูบอลสด monomax ฟรี</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>วิธี สมัคร netflix ฟรี 1 เดือน true 2566</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>168</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>ดูบอลสด 25</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>วิธี สมัคร เน็ต ฟรี ais</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>169</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>ดูบอลสดวันนี้ แมนยู</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>วิธี สมัคร netflix ฟรี 1 เดือน 2568</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>170</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>ดูบอลสด พรีเมียร์ลีก</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>วิธี สมัคร เน็ต ฟรี</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>171</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>ดูบอลสด livescore</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>วิธี สมัคร netflix ฟรี 1 เดือน ais</td>
+            <td>2026-11-28</td>
             <td>High Search Intent</td>
         </tr>
         <tr>
             <td>172</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>รวมเสบสด [ม่วนๆ2025-2026] ລວມເສບສົດ​[ມ່ວນໆ2025-2026]​</td>
-            <td>ຍອດເບິ່ງ 3.784.506 ເທື່ອ</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>วิธี สมัคร netflix ฟรี 1 เดือน</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
         </tr>
         <tr>
             <td>173</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>รวมเสบสด ม่วนๆ2025-2026/ລວມເສບສົດ​ ມ່ວນໆ2025-2026 #ສາມສ່ຽວເມືອງໃຕ້</td>
-            <td>ຍອດເບິ່ງ 2.955.657 ເທື່ອ</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>วิธีสมัครฟรีแลนซ์</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
         </tr>
         <tr>
             <td>174</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>เสบสด เพลงลูกทุ่งบ้านนา2026 #จั่งหวะรำวงลาว/ເສບສົດ​ ເພງລູກທົ່ງບ້ານນາ​2026​ #ຈັ່ງຫວະລຳວົງລາວ</td>
-            <td>ຍອດເບິ່ງ 1.863.255 ເທື່ອ</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>วิธีสมัครฟรี</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
         </tr>
         <tr>
             <td>175</td>
-            <td><span class="badge">หางาน / หารายได้</span></td>
-            <td>Lao Charna De Naal |  Waheguru Simran |  New Shabad Gurbani Kirtan 2026 l Punjabi Dharmik Songs</td>
-            <td>ຍອດເບິ່ງ 1.374.524 ເທື່ອ</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>วิธี สมัคร ฟรี แลน ซ์ fastwork</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
         </tr>
         <tr>
             <td>176</td>
-            <td><span class="badge">หางาน / หารายได้</span></td>
-            <td>เสบสด ม่วนๆ 2026</td>
-            <td>ຍອດເບິ່ງ 936.300 ເທື່ອ</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>วิธี สมัคร อินเตอร์เน็ต ราคา</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
         </tr>
         <tr>
             <td>177</td>
             <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
-            <td>ວິທີຕັ້ງເນັດຫຼັກ5 ລາຍເດືອນ Lao Telecom  | ตั้งเนัด lao telecom | วิธีตั้งเน็ตหลัก 5</td>
-            <td>ຍອດເບິ່ງ 440.201 ເທື່ອ</td>
+            <td>วิธีสมัครเน็ตราคาถูก</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
         </tr>
         <tr>
             <td>178</td>
-            <td><span class="badge">หางาน / หารายได้</span></td>
-            <td>ວິທີແລກຄະແນນ Lao Telecom | ແລກຄະແນນຫຼັກ5 | ສອນແລກຄະແນນຫລັກ5 | วิธีแลกคะแนนหลัก5</td>
-            <td>ຍອດເບິ່ງ 328.403 ເທື່ອ</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>วิธี สมัคร grok ราคา ถูก</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
         </tr>
         <tr>
             <td>179</td>
             <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
-            <td>ວິທີຮັບດາຕ້າຟຣີ ຫຼັກ9 ຫຼັກ5 วิธีรับดาต้าฟรี Unitel Lao Telecom ເນັດຟຣີ</td>
-            <td>ຍອດເບິ່ງ 125.211 ເທື່ອ</td>
+            <td>วิธี สมัคร เน็ต ราคา ราย เดือน</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
         </tr>
         <tr>
             <td>180</td>
-            <td><span class="badge">หางาน / หารายได้</span></td>
-            <td>วิธีทำส้มปลานิน - Som Pa : Le Secret Lao du Poisson Fermenté</td>
-            <td>ຍອດເບິ່ງ 53.778 ເທື່ອ</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>วิธี สมัคร wetv ราคา ถูก</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
         </tr>
         <tr>
             <td>181</td>
-            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>ວິທີສະໝັກ PayPal ລາວ ດ້ວຍມືຖື  ພ້ອມຢືນຢັນບັດເພື່ອຊື້ ແລະ ຮັບເງິນ | ປີ 2023 |  วิธีสมัคร Paypal</td>
-            <td>ຍອດເບິ່ງ 46.220 ເທື່ອ</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>วิธีสมัครแพ็กเกจราคา</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
         </tr>
         <tr>
             <td>182</td>
             <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
-            <td>học tiếng Lào ຮຽນພາສາຫວຽດ</td>
-            <td>ຍອດເບິ່ງ 70.654 ເທື່ອ</td>
+            <td>วิธี สมัคร chatgpt ราคา ถูก</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
         </tr>
         <tr>
             <td>183</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>ວິທີສະໝັກ ແອັບ Lao TV ເພື່ອເບິ່ງມະຫາກຳບານໂລກ 2026 Register Lao TV App for FiFa World Cup 2026</td>
-            <td>ຍອດເບິ່ງ 15.664 ເທື່ອ</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>วิธี สมัคร netflix ราคา</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
         </tr>
         <tr>
             <td>184</td>
             <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
-            <td>ວິທີຕິດຕັ້ງ ແລະ ລົງທະບຽນ ແອັບ LAO TV  (IOS)</td>
-            <td>ຍອດເບິ່ງ 10.335 ເທື່ອ</td>
+            <td>วิธี สมัคร netflix ราคา ถูก</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
         </tr>
         <tr>
             <td>185</td>
             <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
-            <td>ວິທີລົງທະບຽນ ແອັບ MJ Saduak ຂອງທະນາຄານ ມາຣູຮານ ເຈແປນ ລາວ   How o register MJ Saduak Mobile App</td>
-            <td>ຍອດເບິ່ງ 3.567 ເທື່ອ</td>
+            <td>วิธี สมัคร เน็ต ราคา</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
         </tr>
         <tr>
             <td>186</td>
             <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
-            <td>ວິທີນຳໃຊ້ ແອັບ MJ Saduak ຂອງ ທະນາຄານ ມາຣູຮານ ເຈແປນ ລາວ</td>
-            <td>ຍອດເບິ່ງ 1.988 ເທື່ອ</td>
+            <td>วิธี สมัคร แอ ป เป๋า ตังค์</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
         </tr>
         <tr>
             <td>187</td>
-            <td><span class="badge">หาคู่ / ความสัมพันธ์</span></td>
-            <td>Lao song ( ຫາຄູ່ )</td>
-            <td>ຍອດເບິ່ງ 61 ເທື່ອ</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>วิธี สมัคร แอ ป เป๋า ตัง คนละ ครึ่ง</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
         </tr>
         <tr>
             <td>188</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>🔴Live! ถ่ายทอดสดหวยวันนี้ 16 พฤศจิกายน 2569 รับชมไลฟ์สดการออกรางวัลสลากกินแบ่งรัฐบาลล่าสุด</td>
-            <td>ຍອດເບິ່ງ 2.172.794 ເທື່ອ</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>วิธี สมัคร แอ ป ธ ก ส</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
         </tr>
         <tr>
             <td>189</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>Live ถ่ายทอดสดหวยลาว 10 มกราคม 2568 "หวยลาววันนี้" LaoLottery หวยลาววันศุกร์ ตรวจหวยลาวล่าสุด</td>
-            <td>ຍອດເບິ່ງ 1.207.678 ເທື່ອ</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>วิธี สมัคร แอ ป ธนาคาร ธ ก ส</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
         </tr>
         <tr>
             <td>190</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>🛑ถ่ายทอดสดผลออกรางวัลสลากกินแบ่ง รัฐบาล 16 พ.ย  69 #ตรวจหวย #ใบตรวจหวย</td>
-            <td>ຍອດເບິ່ງ 1.022.118 ເທື່ອ</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>วิธี สมัคร แอ ป กรุง ไทย</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
         </tr>
         <tr>
             <td>191</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>Live ถ่ายทอดสดหวยลาว 13 มกราคม 2568 "หวยลาววันนี้" LaoLottery หวยลาววันจันทร์ ตรวจหวยลาวล่าสุด</td>
-            <td>ຍອດເບິ່ງ 784.498 ເທື່ອ</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>วิธี สมัคร แอ ป ttb</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
         </tr>
         <tr>
             <td>192</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>Live ถ่ายทอดสดหวยลาว 24 ตุลาคม 2568 "หวยลาววันนี้" หวยลาววันศุกร์ ตรวจผลหวยลาวล่าสุด LaoLottery</td>
-            <td>ຍອດເບິ່ງ 740.589 ເທື່ອ</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>วิธี สมัคร แอ ป เป๋า ตัง ใหม่</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
         </tr>
         <tr>
             <td>193</td>
-            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>Tee Oudalay : ເພງ ເງິນ/เงิน/Money official MV</td>
-            <td>ຍອດເບິ່ງ 10.662.290 ເທື່ອ</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>วิธีสมัคร แอปเป๋าตัง</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
         </tr>
         <tr>
             <td>194</td>
-            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>อ.ทรงฤทธิ์ ไขประวัติศาสตร์ “ไทย-ลาว” พี่น้องกันจริงไหม? (ตอนที่1) | ลับหลังไมค์ EP.30 | ข่าวช่อง8</td>
-            <td>ຍອດເບິ່ງ 783.971 ເທື່ອ</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>วิธีสมัคร แอปเปิ้ลไอดี ใหม่</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
         </tr>
         <tr>
             <td>195</td>
-            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>โอนเงิน โอนวัน ในระบบ Ais(เอไอเอส)ง่ายและเร็ว/Coco Smile</td>
-            <td>ຍອດເບິ່ງ 473.307 ເທື່ອ</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>วิธีสมัคร แอปเปิ้ลไอดี</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
         </tr>
         <tr>
             <td>196</td>
-            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>ວິທີເປີດບັນຊີທະນາຄານ BCEL One ດ້ວຍຕົວເອງ ບໍ່ງໍ້ສາວທະນາຄານ</td>
-            <td>ຍອດເບິ່ງ 398.851 ເທື່ອ</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>วิธี สมัคร wetv vip ยัง ไง</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
         </tr>
         <tr>
             <td>197</td>
-            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
-            <td>เปิดเรื่องลี้ลับ! 7 คนติดถ้ำเหมืองในลาว</td>
-            <td>ຍອດເບິ່ງ 403.672 ເທື່ອ</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>วิธี สมัคร facebook ทํา ยัง ไง</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
         </tr>
         <tr>
             <td>198</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>บ่โสดบ่อนุญาตให้จีบ - ปลาย กนกพร【OFFICIAL MV】</td>
-            <td>ຍອດເບິ່ງ 55.440.507 ເທື່ອ</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>วิธี สมัคร อีเมล์ ทํา ยัง ไง</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
         </tr>
         <tr>
             <td>199</td>
-            <td><span class="badge">หาคู่ / ความสัมพันธ์</span></td>
-            <td>คนมีคู่ที่อยู่คนเดียว - ต่าย อรทัย【MUSIC VIDEO】</td>
-            <td>ຍອດເບິ່ງ 38.412.294 ເທື່ອ</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>วิธีสมัครเน็ตทํายังไง</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
         </tr>
         <tr>
             <td>200</td>
-            <td><span class="badge">บันเทิง / หวย / กีฬา</span></td>
-            <td>[Live Session] บ่โสดบ่อนุญาตให้จีบ - ปลาย กนกพร</td>
-            <td>ຍອດເບິ່ງ 23.085.187 ເທື່ອ</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>วิธี สมัคร gmail ทํา ยัง ไง</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
         </tr>
         <tr>
             <td>201</td>
-            <td><span class="badge">หาคู่ / ความสัมพันธ์</span></td>
-            <td>แค่โสด - ฝนฝน  & จินน้อย PTmusic【4K COVER VERSION】original :  SOLOIST feat แร๊พอีสาน</td>
-            <td>ຍອດເບິ່ງ 20.983.822 ເທື່ອ</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>วิธี สมัคร tiktok ทํา ยัง ไง</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
         </tr>
         <tr>
             <td>202</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>วิธี สมัคร whatsapp ทํา ยัง ไง</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>203</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>วิธี สมัคร netflix ทํา ยัง ไง</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>204</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>วิธี สมัคร line ทํา ยัง ไง</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>205</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>วิธี สมัคร roblox ยัง ไง</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>206</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>วิธี สมัคร alipay 2026</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>207</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>วิธี สมัคร gmail 2026</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>208</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>วิธี สมัคร wise 2026</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>209</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>วิธี สมัคร paypal 2026</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>210</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>วิธี สมัคร wechat 2026</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>211</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>วิธี สมัคร weibo 2026</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>212</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>วิธี สมัคร douyin 2026</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>213</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>วิธี สมัคร etsy 2026</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>214</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>วิธี สมัคร payoneer 2026</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>215</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>วิธี สมัคร vk 2026</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>216</td>
+            <td><span class="badge">หางาน / หารายได้</span></td>
+            <td>หา คน งาน ลาว ได้ ที่ไหน</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>217</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>แอ ป สั่ง ของ จาก จีน มา ไทย</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>218</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>แอ ป สั่ง ของ จาก จีน ภาษา ไทย</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>219</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>แอ ป สั่ง ของ จาก ไทย</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>220</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>สั่ง ของ จาก ebay มา ไทย ยัง ไง</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>221</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>สั่ง ของ จาก ญี่ปุ่น มา ไทย ยัง ไง</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>222</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>สั่ง ของ จาก amazon มา ไทย ยัง ไง</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>223</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>แอ พ เช็ค พัสดุ ฟรี</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>224</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>เช็ค พัสดุ ฟรี</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>225</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>เช็ค ราคา พัสดุ kex</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>226</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>เช็ค ราคา พัสดุ ต่าง ประเทศ ไปรษณีย์ ไทย</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>227</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>เช็ค ราคา พัสดุ ems</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>228</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>เช็ค ราคา พัสดุ kerry</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>229</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>เช็ค ราคา พัสดุ spx</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>230</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>เช็ค ราคา พัสดุ ไปรษณีย์ ไทย</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>231</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>เช็ค ราคา พัสดุ เค อ รี่</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>232</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>เช็ค ราคา พัสดุ j&t</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>233</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>เช็ค ราคา พัสดุ แฟลช</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>234</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>เช็ค พัสดุ ราคา</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>235</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>เช็ค เลข พัสดุ แอ ป เปิ้ ล</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>236</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>เช็ค พัสดุ ทุก แอ ป</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>237</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>เช็คพัสดุแอปสะสม</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>238</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>เช็ค พัสดุ แอ ป แฟลช</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>239</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>เช็ค พัสดุ แอ ป จีน</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>240</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>เช็คพัสดุแอปเหลือง</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>241</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>เช็ค พัสดุ แอ ป ส้ม</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>242</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>เช็ค พัสดุ แอ ป shopee</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>243</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>เช็ค พัสดุ แอ ป เถา เป่า</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>244</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>เช็ค พัสดุ แอ ป เปิ้ ล</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>245</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>เช็ค เลข พัสดุ ได้ ที่ไหน</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>246</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>เช็ค พัสดุ แฟลช ว่า อยู่ ที่ไหน</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>247</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>เช็คพัสดุ wb ของที่ไหน</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>248</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>เช็ค พัสดุ flash ได้ ที่ไหน</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>249</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>เช็คพัสดุได้ที่ไหน</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>250</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>เช็ค พัสดุ อยู่ ที่ไหน</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>251</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>เช็คพัสดุที่ไหน</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>252</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>เช็ค พัสดุ sitc ยัง ไง</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>253</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>เช็ค พัสดุ flash ยัง ไง</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>254</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>เช็ค พัสดุ supersport ยัง ไง</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>255</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>เช็ค พัสดุ dst ยัง ไง</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>256</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>เช็ค พัสดุ แฟลช ยัง ไง</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>257</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>เช็ค เลข พัสดุ ยัง ไง</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>258</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>เช็ค พัสดุ kex ยัง ไง</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>259</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>เช็ค พัสดุ shipsmile ยัง ไง pantip</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>260</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>เช็ค พัสดุ ยัง ไง ไม่มี เลข</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>261</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>เช็ค พัสดุ ยัง ไง</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>262</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>แอปโอนเงินไทยไป ลาว</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>263</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>แอปโอนเงินไปลาว</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>264</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>โอน เงิน ไทย ไป ลาว ทํา ยัง ไง</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>265</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>โอนเงินไป บัญชี.ลาวยังไง</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>266</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>โอน เงิน ไทย ไป ลาว ยัง ไง</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>267</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>โอน เงิน ไป ลาว ยัง ไง</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>268</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>เรท ราคา เงิน กีบ วัน นี้</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>269</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>เรท ราคา เงิน กีบ</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>270</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>แลกเงินกีบที่ไหน เรทดี</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>271</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>แลกเงินกีบที่ไหนเรทดีสุด</td>
+            <td>2026-11-28</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>272</td>
             <td><span class="badge">หาคู่ / ความสัมพันธ์</span></td>
             <td>เหมารีสอร์ทสุดหรู จับผิดทีมงานใครจีบกันในสตู โดน…!! (SPD)</td>
+            <td>-</td>
             <td>ຍອດເບິ່ງ 19.349.953 ເທື່ອ</td>
+        </tr>
+        <tr>
+            <td>273</td>
+            <td><span class="badge">หาคู่ / ความสัมพันธ์</span></td>
+            <td>แค่โสด - ฝนฝน  & จินน้อย PTmusic【4K COVER VERSION】original :  SOLOIST feat แร๊พอีสาน</td>
+            <td>-</td>
+            <td>ຍອດເບິ່ງ 20.983.822 ເທື່ອ</td>
+        </tr>
+        <tr>
+            <td>274</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>[Live Session] บ่โสดบ่อนุญาตให้จีบ - ปลาย กนกพร</td>
+            <td>-</td>
+            <td>ຍອດເບິ່ງ 23.085.187 ເທື່ອ</td>
+        </tr>
+        <tr>
+            <td>275</td>
+            <td><span class="badge">หาคู่ / ความสัมพันธ์</span></td>
+            <td>คนมีคู่ที่อยู่คนเดียว - ต่าย อรทัย【MUSIC VIDEO】</td>
+            <td>-</td>
+            <td>ຍອດເບິ່ງ 38.412.294 ເທື່ອ</td>
+        </tr>
+        <tr>
+            <td>276</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>บ่โสดบ่อนุญาตให้จีบ - ปลาย กนกพร【OFFICIAL MV】</td>
+            <td>-</td>
+            <td>ຍອດເບິ່ງ 55.440.507 ເທື່ອ</td>
+        </tr>
+        <tr>
+            <td>277</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>เปิดเรื่องลี้ลับ! 7 คนติดถ้ำเหมืองในลาว</td>
+            <td>-</td>
+            <td>ຍອດເບິ່ງ 403.705 ເທື່ອ</td>
+        </tr>
+        <tr>
+            <td>278</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>ວິທີເປີດບັນຊີທະນາຄານ BCEL One ດ້ວຍຕົວເອງ ບໍ່ງໍ້ສາວທະນາຄານ</td>
+            <td>-</td>
+            <td>ຍອດເບິ່ງ 398.853 ເທື່ອ</td>
+        </tr>
+        <tr>
+            <td>279</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>โอนเงิน โอนวัน ในระบบ Ais(เอไอเอส)ง่ายและเร็ว/Coco Smile</td>
+            <td>-</td>
+            <td>ຍອດເບິ່ງ 473.309 ເທື່ອ</td>
+        </tr>
+        <tr>
+            <td>280</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>อ.ทรงฤทธิ์ ไขประวัติศาสตร์ “ไทย-ลาว” พี่น้องกันจริงไหม? (ตอนที่1) | ลับหลังไมค์ EP.30 | ข่าวช่อง8</td>
+            <td>-</td>
+            <td>ຍອດເບິ່ງ 784.035 ເທື່ອ</td>
+        </tr>
+        <tr>
+            <td>281</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>Tee Oudalay : ເພງ ເງິນ/เงิน/Money official MV</td>
+            <td>-</td>
+            <td>ຍອດເບິ່ງ 10.662.360 ເທື່ອ</td>
+        </tr>
+        <tr>
+            <td>282</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>Live ถ่ายทอดสดหวยลาว 24 ตุลาคม 2568 "หวยลาววันนี้" หวยลาววันศุกร์ ตรวจผลหวยลาวล่าสุด LaoLottery</td>
+            <td>-</td>
+            <td>ຍອດເບິ່ງ 740.589 ເທື່ອ</td>
+        </tr>
+        <tr>
+            <td>283</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>Live ถ่ายทอดสดหวยลาว 13 มกราคม 2568 "หวยลาววันนี้" LaoLottery หวยลาววันจันทร์ ตรวจหวยลาวล่าสุด</td>
+            <td>-</td>
+            <td>ຍອດເບິ່ງ 784.498 ເທື່ອ</td>
+        </tr>
+        <tr>
+            <td>284</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>🛑ถ่ายทอดสดผลออกรางวัลสลากกินแบ่ง รัฐบาล 16 พ.ย  69 #ตรวจหวย #ใบตรวจหวย</td>
+            <td>-</td>
+            <td>ຍອດເບິ່ງ 1.022.118 ເທື່ອ</td>
+        </tr>
+        <tr>
+            <td>285</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>Live ถ่ายทอดสดหวยลาว 10 มกราคม 2568 "หวยลาววันนี้" LaoLottery หวยลาววันศุกร์ ตรวจหวยลาวล่าสุด</td>
+            <td>-</td>
+            <td>ຍອດເບິ່ງ 1.207.678 ເທື່ອ</td>
+        </tr>
+        <tr>
+            <td>286</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>🔴Live! ถ่ายทอดสดหวยวันนี้ 16 พฤศจิกายน 2569 รับชมไลฟ์สดการออกรางวัลสลากกินแบ่งรัฐบาลล่าสุด</td>
+            <td>-</td>
+            <td>ຍອດເບິ່ງ 2.172.794 ເທື່ອ</td>
+        </tr>
+        <tr>
+            <td>287</td>
+            <td><span class="badge">หาคู่ / ความสัมพันธ์</span></td>
+            <td>Lao song ( ຫາຄູ່ )</td>
+            <td>-</td>
+            <td>ຍອດເບິ່ງ 61 ເທື່ອ</td>
+        </tr>
+        <tr>
+            <td>288</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>ວິທີນຳໃຊ້ ແອັບ MJ Saduak ຂອງ ທະນາຄານ ມາຣູຮານ ເຈແປນ ລາວ</td>
+            <td>-</td>
+            <td>ຍອດເບິ່ງ 1.988 ເທື່ອ</td>
+        </tr>
+        <tr>
+            <td>289</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>ວິທີລົງທະບຽນ ແອັບ MJ Saduak ຂອງທະນາຄານ ມາຣູຮານ ເຈແປນ ລາວ   How o register MJ Saduak Mobile App</td>
+            <td>-</td>
+            <td>ຍອດເບິ່ງ 3.567 ເທື່ອ</td>
+        </tr>
+        <tr>
+            <td>290</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>ວິທີຕິດຕັ້ງ ແລະ ລົງທະບຽນ ແອັບ LAO TV  (IOS)</td>
+            <td>-</td>
+            <td>ຍອດເບິ່ງ 10.335 ເທື່ອ</td>
+        </tr>
+        <tr>
+            <td>291</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ວິທີສະໝັກ ແອັບ Lao TV ເພື່ອເບິ່ງມະຫາກຳບານໂລກ 2026 Register Lao TV App for FiFa World Cup 2026</td>
+            <td>-</td>
+            <td>ຍອດເບິ່ງ 15.664 ເທື່ອ</td>
+        </tr>
+        <tr>
+            <td>292</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>học tiếng Lào ຮຽນພາສາຫວຽດ</td>
+            <td>-</td>
+            <td>ຍອດເບິ່ງ 70.654 ເທື່ອ</td>
+        </tr>
+        <tr>
+            <td>293</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>ວິທີສະໝັກ PayPal ລາວ ດ້ວຍມືຖື  ພ້ອມຢືນຢັນບັດເພື່ອຊື້ ແລະ ຮັບເງິນ | ປີ 2023 |  วิธีสมัคร Paypal</td>
+            <td>-</td>
+            <td>ຍອດເບິ່ງ 46.220 ເທື່ອ</td>
+        </tr>
+        <tr>
+            <td>294</td>
+            <td><span class="badge">หางาน / หารายได้</span></td>
+            <td>วิธีทำส้มปลานิน - Som Pa : Le Secret Lao du Poisson Fermenté</td>
+            <td>-</td>
+            <td>ຍອດເບິ່ງ 53.778 ເທື່ອ</td>
+        </tr>
+        <tr>
+            <td>295</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>ວິທີຮັບດາຕ້າຟຣີ ຫຼັກ9 ຫຼັກ5 วิธีรับดาต้าฟรี Unitel Lao Telecom ເນັດຟຣີ</td>
+            <td>-</td>
+            <td>ຍອດເບິ່ງ 125.212 ເທື່ອ</td>
+        </tr>
+        <tr>
+            <td>296</td>
+            <td><span class="badge">หางาน / หารายได้</span></td>
+            <td>ວິທີແລກຄະແນນ Lao Telecom | ແລກຄະແນນຫຼັກ5 | ສອນແລກຄະແນນຫລັກ5 | วิธีแลกคะแนนหลัก5</td>
+            <td>-</td>
+            <td>ຍອດເບິ່ງ 328.406 ເທື່ອ</td>
+        </tr>
+        <tr>
+            <td>297</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>ວິທີຕັ້ງເນັດຫຼັກ5 ລາຍເດືອນ Lao Telecom  | ตั้งเนัด lao telecom | วิธีตั้งเน็ตหลัก 5</td>
+            <td>-</td>
+            <td>ຍອດເບິ່ງ 440.204 ເທື່ອ</td>
+        </tr>
+        <tr>
+            <td>298</td>
+            <td><span class="badge">หางาน / หารายได้</span></td>
+            <td>เสบสด ม่วนๆ 2026</td>
+            <td>-</td>
+            <td>ຍອດເບິ່ງ 936.335 ເທື່ອ</td>
+        </tr>
+        <tr>
+            <td>299</td>
+            <td><span class="badge">หางาน / หารายได้</span></td>
+            <td>Lao Charna De Naal |  Waheguru Simran |  New Shabad Gurbani Kirtan 2026 l Punjabi Dharmik Songs</td>
+            <td>-</td>
+            <td>ຍອດເບິ່ງ 1.374.397 ເທື່ອ</td>
+        </tr>
+        <tr>
+            <td>300</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>เสบสด เพลงลูกทุ่งบ้านนา2026 #จั่งหวะรำวงลาว/ເສບສົດ​ ເພງລູກທົ່ງບ້ານນາ​2026​ #ຈັ່ງຫວະລຳວົງລາວ</td>
+            <td>-</td>
+            <td>ຍອດເບິ່ງ 1.863.309 ເທື່ອ</td>
+        </tr>
+        <tr>
+            <td>301</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>รวมเสบสด ม่วนๆ2025-2026/ລວມເສບສົດ​ ມ່ວນໆ2025-2026 #ສາມສ່ຽວເມືອງໃຕ້</td>
+            <td>-</td>
+            <td>ຍອດເບິ່ງ 2.955.744 ເທື່ອ</td>
+        </tr>
+        <tr>
+            <td>302</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>รวมเสบสด [ม่วนๆ2025-2026] ລວມເສບສົດ​[ມ່ວນໆ2025-2026]​</td>
+            <td>-</td>
+            <td>ຍອດເບິ່ງ 3.784.563 ເທື່ອ</td>
+        </tr>
+        <tr>
+            <td>303</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดูบอลสด livescore</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>304</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดูบอลสด พรีเมียร์ลีก</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>305</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดูบอลสดวันนี้ แมนยู</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>306</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดูบอลสด 25</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>307</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดูบอลสด monomax ฟรี</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>308</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดูบอลสด facebook</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>309</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดูบอลออนไลน์สด</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>310</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดูบอลสดฟรี</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>311</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดูบอลสด 365</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>312</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดูบอลสด 199</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>313</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดูบอลดูหนัง</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>314</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดูบอลสด 999</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>315</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดูบอลสด วันนี้</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>316</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดูบอลออนไลน์</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>317</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ดูบอลสด</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>318</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>หวยลาว 6 ตัว ย้อน หลัง ทุกงวด 2568</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>319</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>หวยลาวออก</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>320</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>หวยลาว 6 ตัว ย้อน หลัง ทุกงวด 69</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>321</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>หวยลาวออกวันนี้</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>322</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>หวยลาวออกวันนี้ สด</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>323</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>หวยลาวออกกี่โมง</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>324</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>หวยลาวล่าสุด</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>325</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>หวยลาวพัฒนาวันนี้</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>326</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>หวยลาวออกอะไร</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>327</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>หวยลาวย้อนหลัง</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>328</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>หวยลาววันนี้ออกอะไร</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>329</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>หวยลาววันนี้</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>330</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ຂ່າວສານ 2024</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>331</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ຂ່າວສານ 2025</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>332</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ຂ່າວສານ 2026</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>333</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ຂ່າວ 2026</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>334</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ຂ່າວກິລາ lao national tv</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>335</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ຂ່າວຕ່າງປະເທດ 2026</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>336</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ຂ່າວ ປກສ 2025</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>337</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ຂ່າວລາວ 2024</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>338</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ຂ່າວລາວ 2026</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>339</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ຂ່າວລາວ 2025</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>340</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ຫວຍລາວ ตรวจหวยลาววันนี้10</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>341</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ຫວຍລາວ ตรวจหวยลาว6ตัว</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>342</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ຫວຍລາວ ตรวจหวยลาววันนี้30</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>343</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ຫວຍລາວ ตรวจหวยลาววันนี้</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>344</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ຫວຍລາວ ตรวจ หวย ลาว ล่าสุด วัน นี้ ไทยรัฐ</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>345</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ຫວຍລາວ ตรวจหวยลาว ล่าสุด</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>346</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ຫວຍລາວ ตรวจหวยลาววันนี้29</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>347</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ຫວຍລາວ ตรวจหวยลาว ล่าสุด วันนี้</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>348</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ຫວຍລາວ ตรวจหวยลาว</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>349</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ຫວຍລາວ ตรวจ หวย</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>350</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ຫວຍລາວ app</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>351</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ຫວຍລາວ 2024</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>352</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ຫວຍລາວ 2025</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>353</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ຫວຍລາວ ວັນນີ້ 2025</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>354</td>
+            <td><span class="badge">บันเทิง / หวย / โซเชียล</span></td>
+            <td>ຫວຍລາວວັນນີ້ 2026</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>355</td>
+            <td><span class="badge">หาคู่ / ความสัมพันธ์</span></td>
+            <td>คน ลาว เล่น แอ ป หา คู่ อะไร</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>356</td>
+            <td><span class="badge">หาคู่ / ความสัมพันธ์</span></td>
+            <td>แอ ป หา คู่ ลาว</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>357</td>
+            <td><span class="badge">หาคู่ / ความสัมพันธ์</span></td>
+            <td>สาวลาวเล่นแอพหาคู่อะไร</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>358</td>
+            <td><span class="badge">หาคู่ / ความสัมพันธ์</span></td>
+            <td>ไปหาแฟนที่ลาว</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>359</td>
+            <td><span class="badge">หาคู่ / ความสัมพันธ์</span></td>
+            <td>แอ ป หา แฟน ลาว</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>360</td>
+            <td><span class="badge">หาคู่ / ความสัมพันธ์</span></td>
+            <td>อยาก หา แฟน ลาว</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>361</td>
+            <td><span class="badge">หาคู่ / ความสัมพันธ์</span></td>
+            <td>หาแฟนคนลาวยังไง</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>362</td>
+            <td><span class="badge">หาคู่ / ความสัมพันธ์</span></td>
+            <td>หา แฟน คน ลาว</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>363</td>
+            <td><span class="badge">หาคู่ / ความสัมพันธ์</span></td>
+            <td>หา แฟน ลาว ใน ไทย</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>364</td>
+            <td><span class="badge">หาคู่ / ความสัมพันธ์</span></td>
+            <td>หา แฟน ลาว</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>365</td>
+            <td><span class="badge">หาคู่ / ความสัมพันธ์</span></td>
+            <td>หาแฟน ลาว บา ดู</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>366</td>
+            <td><span class="badge">หาคู่ / ความสัมพันธ์</span></td>
+            <td>แอ พ หา คู่ ลาว pantip</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>367</td>
+            <td><span class="badge">หาคู่ / ความสัมพันธ์</span></td>
+            <td>หา คู่ ลาว โสด pantip 2022</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>368</td>
+            <td><span class="badge">หาคู่ / ความสัมพันธ์</span></td>
+            <td>หา คู่ คน ลาว</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>369</td>
+            <td><span class="badge">หาคู่ / ความสัมพันธ์</span></td>
+            <td>app หา คู่ ลาว</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>370</td>
+            <td><span class="badge">หาคู่ / ความสัมพันธ์</span></td>
+            <td>หา คู่ ลาว</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>371</td>
+            <td><span class="badge">หาคู่ / ความสัมพันธ์</span></td>
+            <td>app ຫາຄູ່</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>372</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>วิธีสมัคร gmail</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>373</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>วิธีสมัครเน็ตหลัก 9</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>374</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>วิธีสมัครเน็ต</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>375</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>วิธีสมัคร vk ด้วย email</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>376</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>วิธีสมัครเน็ตราคา</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>377</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>วิธีสมัคร 1688 มือ ถือ</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>378</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>วิธีสมัคร email ใหม่</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>379</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>วิธีสมัคร gmail ใหม่</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>380</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>วิธีสมัครเน็ตหลัก 5</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>381</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>ວິທີປ່ຽນ pdf ເປັນ word</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>382</td>
+            <td><span class="badge">หางาน / หารายได้</span></td>
+            <td>ວິທີຂຽນ cv</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>383</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>ວິທີຕັ້ງເນັດ ຫລັກ 9 2026</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>384</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>ວິທີເຕີມເກມ free fire</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>385</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>ວິທີຕັ້ງເນັດ ຫລັກ 9 2025</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>386</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>ວິທີຕັ້ງເນັດ ຫລັກ 5 2026</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>387</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>ວິທີຕັ້ງ play store</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>388</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>ວິທີລົງທະບຽນ unitel</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>389</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>ວິທີເຕີມເກມ mobile legends</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>390</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>ວິທີເຕີມເກມ mobile</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>391</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>ວິທີຕັ້ງເນັດຫລັກ 7 2025</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>392</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>ວິທີຕັ້ງເນັດຫລັກ 7 2024</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>393</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>ວິທີຕັ້ງເນັດ ຫລັກ 5 2024</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>394</td>
+            <td><span class="badge">หางาน / หารายได้</span></td>
+            <td>ວິທີລົງທະບຽນ lao telecom</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>395</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>ວິທີຕັ້ງ google</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>396</td>
+            <td><span class="badge">ตั้งค่าเน็ต / ไอที</span></td>
+            <td>ວິທີຕັ້ງເນັດ ຫລັກ 5 2025</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>397</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>ຫາເງິນຈາກ youtube</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>398</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>app ຫາເງິນ</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>399</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>ຫາເງິນອອນລາຍ 2024</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>400</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>ຫາເງິນອອນລາຍ 2026</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>401</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>ຫາເງິນອອນລາຍ 2025</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>402</td>
+            <td><span class="badge">หางาน / หารายได้</span></td>
+            <td>ຊອກວຽກ 2026</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>403</td>
+            <td><span class="badge">หางาน / หารายได้</span></td>
+            <td>ຊອກວຽກ part time</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>404</td>
+            <td><span class="badge">หางาน / หารายได้</span></td>
+            <td>ຊອກວຽກ 2025</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>405</td>
+            <td><span class="badge">หางาน / หารายได้</span></td>
+            <td>ຊອກວຽກ lao jobs</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>406</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>สั่งของจากไทยมาเยอรมัน</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>407</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>สั่งของจากไทยมาอเมริกา</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>408</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>สั่งของจากไทยมาจีน</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>409</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>สั่งของจากไทยมาออส</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>410</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>สั่งของจากไทยมาญี่ปุ่น</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>411</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>สั่งของจากไทยมาลาว</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>412</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>เช็คพัสดุ flash</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>413</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>เช็คพัสดุshopee</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>414</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>เช็คพัสดุ ems</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>415</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>เช็คพัสดุเคอรี่</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>416</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>เช็คพัสดุ spx</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>417</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>เช็คพัสดุ kex</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>418</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>เช็คพัสดุไปรษณีย์ไทย</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>419</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>เช็คพัสดุ j&t</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>420</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>เช็คพัสดุแฟลช</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>421</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>เช็คพัสดุไปรษณีย์</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>422</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>newton ຂົນສົ່ງ</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>423</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>ຂົນສົ່ງ idea</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>424</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>ຂົນສົ່ງ in english</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>425</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>ຂົນສົ່ງ j&t</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>426</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>ຂົນສົ່ງ captain</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>427</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>ຂົນສົ່ງ dhl</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>428</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>ຂົນສົ່ງ unitel</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>429</td>
+            <td><span class="badge">ขนส่ง / สั่งของข้ามแดน</span></td>
+            <td>ຂົນສົ່ງ anousith</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>430</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>โอนเงินไปลาว ค่าธรรมเนียม</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>431</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>โอนเงินไปลาว กรุงเทพ</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>432</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>โอนเงินไปลาว กสิกร</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>433</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>โอนเงินไปลาว ทํา ยัง ไง</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>434</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>โอนเงินไปลาวยังไง</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>435</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>โอนเงินไปลาว ไทย พาณิชย์</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>436</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>โอนเงินไปลาวผ่าน แอ พ กสิกร</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>437</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>โอนเงินไปลาว กรุงไทย</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>438</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>เรทเงินกีบตอนนี้</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>439</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>เรทเงินกีบลาววันนี้</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>440</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>เรทเงินกีบลาว</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>441</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>เรทเงินกีบเป็นบาท</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>442</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>เรทเงินกีบ ไทย</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>443</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>เรทเงินกีบดอลลาร์</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>444</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>เรทเงินกีบแลกบาท</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>445</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>เรทเงินกีบวันนี้</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>446</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>เรทเงินกีบ บาท</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>447</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>ເຕີມເງິນ mobile legends</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>448</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>ເຕີມເງິນ u money</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>449</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>ເຕີມເງິນ m money</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>450</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>ເຕີມເງິນ unitel</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>451</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>ເຕີມເງິນ free fire</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>452</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>ໂອນເງິນ etl</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>453</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>ໂອນເງິນຜ່ານ bcel one</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>454</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>ໂອນເງິນ ldb</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>455</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>ໂອນເງິນ bcel one</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>456</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>ໂອນເງິນ m phone</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>457</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>ໂອນເງິນ bcel</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>458</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>ໂອນເງິນ unitel</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>459</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>ອັດຕາແລກປ່ຽນມື້ນີ້ 2025</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>460</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>ອັດຕາແລກປ່ຽນ st bank</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>461</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>ອັດຕາແລກປ່ຽນເງິນຕາຕ່າງປະເທດ 2024</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>462</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>ອັດຕາແລກປ່ຽນມື້ນີ້ 2026</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>463</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>ອັດຕາແລກປ່ຽນ ມື້ນີ້ 2023</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>464</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>ອັດຕາແລກປ່ຽນ bcel one</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>465</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>ອັດຕາແລກປ່ຽນ 2026 ວັນນີ້</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>466</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>ອັດຕາແລກປ່ຽນເງິນຕາຕ່າງປະເທດ 2025</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>467</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>ອັດຕາແລກປ່ຽນເງິນຕາຕ່າງປະເທດ 2026</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>468</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>ອັດຕາແລກປ່ຽນ ldb</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>469</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>ອັດຕາແລກປ່ຽນ ມື້ນີ້ 2024</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>470</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>ອັດຕາແລກປ່ຽນ 2025</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>471</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>ອັດຕາແລກປ່ຽນ 2026</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>472</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>ອັດຕາແລກປ່ຽນ ມື້ນີ້ bcel</td>
+            <td>-</td>
+            <td>High Search Intent</td>
+        </tr>
+        <tr>
+            <td>473</td>
+            <td><span class="badge">การเงิน / โอน / เติมเงิน</span></td>
+            <td>ອັດຕາແລກປ່ຽນ ມື້ນີ້ 2026</td>
+            <td>-</td>
+            <td>High Search Intent</td>
         </tr></tbody>
                 </table>
             </div>
@@ -1266,8 +3367,8 @@
     </div>
 
     <script>
-        const labels = ["การเงิน / โอน / เติมเงิน", "บันเทิง / หวย / กีฬา", "ตั้งค่าเน็ต / ไอที", "ขนส่ง / สั่งของข้ามแดน", "หาคู่ / ความสัมพันธ์", "หางาน / หารายได้"];
-        const dataValues = [58, 63, 25, 24, 21, 11];
+        const labels = ["การเงิน / โอน / เติมเงิน", "บันเทิง / หวย / โซเชียล", "ตั้งค่าเน็ต / ไอที", "ขนส่ง / สั่งของข้ามแดน", "หาคู่ / ความสัมพันธ์", "หางาน / หารายได้"];
+        const dataValues = [77, 181, 72, 69, 35, 39];
         const colors = ['#38bdf8', '#818cf8', '#34d399', '#fbbf24', '#f472b6', '#a78bfa'];
 
         new Chart(document.getElementById('barChart'), {
