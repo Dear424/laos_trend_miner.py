@@ -1,0 +1,22 @@
+name: Update Laos Trend Dashboard
+on:
+  workflow_dispatch: # กดสั่งรันเองได้ทุกเมื่อ
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests
+      - run: python laos_trend_miner.py
+      - name: Commit & Push Dashboard
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add index.html laos_market_insights.csv
+          git commit -m "Auto update Laos trend dashboard" || exit 0
+          git push
